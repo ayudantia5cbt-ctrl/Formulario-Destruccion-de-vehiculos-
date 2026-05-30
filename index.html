@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Formulario Premium Bomberos Temuco
+</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="styles.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="main-container"
+id="formulario">
+
+<header class="header">
+
+<div class="logo-section">
+
+<img
+class="logo"
+src="logo_bomberos_temuco.png">
+
+<div>
+
+<h1>
+CUERPO DE BOMBEROS DE TEMUCO
+</h1>
+
+<p class="subtitle">
+FORMULARIO DESTRUCCIÓN VEHÍCULOS
+</p>
+
+</div>
+
+</div>
+
+<div class="correlativo-box">
+
+<span class="correlativo-label">
+N° FORMULARIO
+</span>
+
+<span
+id="numeroFormulario"
+class="correlativo-number">
+
+00001
+
+</span>
+
+</div>
+
+</header>
+
+<!-- DATOS VEHÍCULO -->
+
+<section class="card">
+
+<div class="section-title">
+
+<i class="fa-solid fa-car"></i>
+
+<h2>
+1. DATOS DEL VEHÍCULO
+</h2>
+
+</div>
+
+<div class="grid">
+
+<div class="input-group">
+
+<label>
+Fecha
+</label>
+
+<input
+id="fecha"
+type="date">
+
+</div>
+
+<div class="input-group">
+
+<label>
+Compañía
+</label>
+
+<input
+id="compania"
+placeholder="Ingrese compañía">
+
+</div>
+
+<div class="input-group">
+
+<label>
+Marca
+</label>
+
+<input
+id="marca"
+placeholder="Ingrese marca">
+
+</div>
+
+<div class="input-group">
+
+<label>
+Modelo
+</label>
+
+<input
+id="modelo"
+placeholder="Ingrese modelo">
+
+</div>
+
+<div class="input-group">
+
+<label>
+Año
+</label>
+
+<input
+id="anio"
+placeholder="Ingrese año">
+
+</div>
+
+<div class="input-group">
+
+<label>
+Color
+</label>
+
+<input
+id="color"
+placeholder="Ingrese color">
+
+</div>
+
+<div class="input-group">
+
+<label>
+PPU
+</label>
+
+<input
+id="ppu"
+placeholder="Ingrese PPU">
+
+</div>
+
+<div class="input-group">
+
+<label>
+RUC
+</label>
+
+<input
+id="ruc"
+placeholder="Ingrese RUC">
+
+</div>
+
+<div class="input-group">
+
+<label>
+RUE
+</label>
+
+<input
+id="rue"
+placeholder="Ingrese RUE">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOTOS -->
+
+<section class="card">
+
+<div class="section-title">
+
+<i class="fa-solid fa-camera"></i>
+
+<h2>
+2. REGISTRO FOTOGRÁFICO
+</h2>
+
+</div>
+
+<div class="photos">
+
+<label class="photo-box">
+
+<input
+type="file"
+accept="image/*"
+onchange="previewImage(event,0)"
+hidden>
+
+<img id="preview0"
+class="preview">
+
+<div
+id="text0"
+class="photo-placeholder">
+
+<i class="fa-solid fa-camera"></i>
+
+<span>
+Foto 1
+</span>
+
+</div>
+
+</label>
+
+<label class="photo-box">
+
+<input
+type="file"
+accept="image/*"
+onchange="previewImage(event,1)"
+hidden>
+
+<img id="preview1"
+class="preview">
+
+<div
+id="text1"
+class="photo-placeholder">
+
+<i class="fa-solid fa-camera"></i>
+
+<span>
+Foto 2
+</span>
+
+</div>
+
+</label>
+
+<label class="photo-box">
+
+<input
+type="file"
+accept="image/*"
+onchange="previewImage(event,2)"
+hidden>
+
+<img id="preview2"
+class="preview">
+
+<div
+id="text2"
+class="photo-placeholder">
+
+<i class="fa-solid fa-camera"></i>
+
+<span>
+Foto 3
+</span>
+
+</div>
+
+</label>
+
+<label class="photo-box">
+
+<input
+type="file"
+accept="image/*"
+onchange="previewImage(event,3)"
+hidden>
+
+<img id="preview3"
+class="preview">
+
+<div
+id="text3"
+class="photo-placeholder">
+
+<i class="fa-solid fa-camera"></i>
+
+<span>
+Foto 4
+</span>
+
+</div>
+
+</label>
+
+<label class="photo-box">
+
+<input
+type="file"
+accept="image/*"
+onchange="previewImage(event,4)"
+hidden>
+
+<img id="preview4"
+class="preview">
+
+<div
+id="text4"
+class="photo-placeholder">
+
+<i class="fa-solid fa-camera"></i>
+
+<span>
+Foto 5
+</span>
+
+</div>
+
+</label>
+
+<label class="photo-box">
+
+<input
+type="file"
+accept="image/*"
+onchange="previewImage(event,5)"
+hidden>
+
+<img id="preview5"
+class="preview">
+
+<div
+id="text5"
+class="photo-placeholder">
+
+<i class="fa-solid fa-camera"></i>
+
+<span>
+Foto 6
+</span>
+
+</div>
+
+</label>
+
+</div>
+
+</section>
+
+<!-- OBSERVACIONES -->
+
+<section class="card">
+
+<div class="section-title">
+
+<i class="fa-solid fa-clipboard"></i>
+
+<h2>
+3. OBSERVACIONES
+</h2>
+
+</div>
+
+<textarea
+id="observaciones"
+placeholder="Ingrese observaciones relevantes..."></textarea>
+
+</section>
+
+<!-- RESPONSABLE -->
+
+<section class="card">
+
+<div class="section-title">
+
+<i class="fa-solid fa-user"></i>
+
+<h2>
+4. RESPONSABLE DE DESTRUIR
+</h2>
+
+</div>
+
+<div class="firma-info">
+
+<input
+id="nombreResponsable"
+type="text"
+placeholder="Nombre Responsable de Destruir"
+class="firma-input">
+
+<input
+id="cargoResponsable"
+type="text"
+placeholder="Cargo Responsable de Destruir"
+class="firma-input">
+
+<div class="signature-line"></div>
+
+</div>
+
+</section>
+
+<!-- AUTORIZA -->
+
+<section class="card">
+
+<div class="section-title gold">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h2>
+5. AUTORIZACIÓN DE DESTRUCCIÓN
+</h2>
+
+</div>
+
+<div class="firma-info">
+
+<input
+id="nombreAutoriza"
+type="text"
+placeholder="Nombre quien autoriza destrucción"
+class="firma-input">
+
+<input
+id="cargoAutoriza"
+type="text"
+placeholder="Cargo quien autoriza"
+class="firma-input">
+
+<div class="signature-line"></div>
+
+</div>
+
+</section>
+
+<!-- BOTONES -->
+
+<div class="buttons">
+
+<button
+class="save-btn"
+onclick="guardarFormulario()">
+
+<i class="fa-solid fa-cloud-arrow-up"></i>
+
+Guardar en Google
+
+</button>
+
+<button
+class="pdf-btn"
+onclick="exportarPDF()">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Exportar PDF
+
+</button>
+
+</div>
+
+<div class="footer-bar">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<span>
+Cuerpo de Bomberos de Temuco
+</span>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
